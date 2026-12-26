@@ -1,11 +1,9 @@
 cff-version: 1.2.0
 message: "Bila memakai perangkat lunak ini, mohon sitasi seperti di bawah."
 type: software
-title: "Forensik Naskah: plugin Claude untuk memeriksa konsistensi angka, data, dan pernyataan etik naskah ilmiah"
+title: "Forensik Naskah: plugin Claude untuk memeriksa konsistensi angka, data, sitasi, dan pernyataan etik naskah ilmiah"
 authors:
   - name: "Benny Sukma Negara"
-version: 1.1.1
-date-released: 2026-12-26
 doi: 10.5281/zenodo.25650796
 license: MIT
 repository-code: "https://github.com/bsnegara/forensik-naskah"

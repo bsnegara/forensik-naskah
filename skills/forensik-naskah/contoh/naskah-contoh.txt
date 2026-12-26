@@ -1,0 +1,3 @@
+Naskah ini dibuat hanya untuk mencoba alat. Isinya bukan penelitian sungguhan, dan sebagian sitasinya sengaja salah.
+
+Tinjauan pustaka disusun menurut PRISMA (Page et al., 2021). Pembelajaran mendalam banyak dipakai untuk pengenalan citra (He dkk., 2016; LeCun et al., 2015). Menurut Ronneberger dkk. (2015), arsitektur U-Net cocok untuk citra medis. Data wawancara dianalisis secara tematik (Braun & Clarke, 2008), dan jumlah informan mengikuti Creswell (2014). Contoh perdebatan mutu data tampak pada Mehra et al. (2020).

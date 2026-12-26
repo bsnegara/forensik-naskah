@@ -1,4 +1,8 @@
-# Forensik Naskah, purwarupa 0.1
+# Forensik Naskah
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25650796.svg)](https://doi.org/10.5281/zenodo.25650796)
+
+Versi 1.1.1, purwarupa: belum diuji pada naskah sungguhan.
 
 Memeriksa naskah ilmiah sebelum dikirim: angka yang mustahil, nilai p yang tidak sesuai, pola janggal pada data mentah, dan pernyataan etik yang belum terlihat.
 
@@ -13,5 +17,7 @@ Memeriksa naskah ilmiah sebelum dikirim: angka yang mustahil, nilai p yang tidak
     python3 skills/forensik-naskah/scripts/periksa_angka.py skills/forensik-naskah/contoh/angka-contoh.csv --data skills/forensik-naskah/contoh/data-contoh.csv
 
 Semua angka dan data di folder contoh adalah buatan, dan sebagian sengaja salah.
+
+**Sitasi:** Benny Sukma Negara. (2026). *Forensik Naskah* (Versi 1.1.1) [Perangkat lunak]. Zenodo. https://doi.org/10.5281/zenodo.25650796
 
 **Lisensi:** [MIT](LICENSE), hak cipta 2026 Benny Sukma Negara. Proyek mandiri, bukan produk resmi Anthropic.

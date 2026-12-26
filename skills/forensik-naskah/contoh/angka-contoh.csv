@@ -1,11 +1,15 @@
-jenis,lokasi,nilai,n,df1,df2,p,butir,catatan
-rerata,"Tabel 1, kelas eksperimen",3.45,20,,,,,skor Likert
-rerata,"Tabel 1, kelas kontrol",3.47,20,,,,,sengaja mustahil
-persen,"Tabel 1, perempuan",54.8,31,,,,,
-persen,"Tabel 1, berasrama",47.0,31,,,,,sengaja mustahil
-t,"Hasil, uji beda",2.20,,28,,0.036,,
-t,"Hasil, uji lanjut",1.20,,28,,0.03,,sengaja salah
-f,"Tabel 3, ANOVA",4.50,,2,57,0.015,,
-chi2,"Hasil, asrama",3.84,,1,,0.05,,
-r,"Hasil, korelasi",0.45,,28,,<0.001,,sengaja salah
-rerata,"Tabel 2, survei besar",3.47,250,,,,,terlalu besar untuk diuji
+jenis,lokasi,nilai,n,df1,df2,p,butir,rerata,min,maks,m1,sd1,n1,m2,sd2,n2,bawah,atas,presisi,recall,catatan
+rerata,"Tabel 1, kelas eksperimen",3.45,20,,,,,,,,,,,,,,,,,,skor Likert
+rerata,"Tabel 1, kelas kontrol",3.47,20,,,,,,,,,,,,,,,,,,sengaja mustahil
+persen,"Tabel 1, perempuan",54.8,31,,,,,,,,,,,,,,,,,,
+persen,"Tabel 1, berasrama",47.0,31,,,,,,,,,,,,,,,,,,sengaja mustahil
+t,"Hasil, uji beda",2.20,,28,,0.036,,,,,,,,,,,,,,,
+t,"Hasil, uji lanjut",1.20,,28,,0.03,,,,,,,,,,,,,,,sengaja salah
+f,"Tabel 3, ANOVA",4.50,,2,57,0.015,,,,,,,,,,,,,,,
+chi2,"Hasil, asrama",3.84,,1,,0.05,,,,,,,,,,,,,,,
+r,"Hasil, korelasi",0.45,,28,,<0.001,,,,,,,,,,,,,,,sengaja salah
+rerata,"Tabel 2, survei besar",3.47,250,,,,,,,,,,,,,,,,,,terlalu besar untuk diuji
+sd,"Tabel 1, skor 1 sampai 5",2.60,20,,,,,3.45,1,5,,,,,,,,,,,sengaja mustahil
+t2,"Hasil, nilai tes",2.31,,,,,,,,,78.4,8.2,30,73.1,9.5,30,,,,,
+rasio,"Tabel 4, OR",2.10,,,,0.002,,,,,,,,,,,1.30,3.39,,,
+f1,"Tabel 5, model B",0.94,,,,,,,,,,,,,,,,,0.91,0.89,sengaja salah

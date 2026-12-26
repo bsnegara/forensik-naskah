@@ -1,8 +1,8 @@
 {
   "name": "forensik-naskah",
   "displayName": "Forensik Naskah",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "license": "MIT",
-  "description": "Memeriksa konsistensi angka, data mentah, sitasi, daftar pustaka, dan kelengkapan pernyataan etik dalam naskah ilmiah",
+  "description": "Agentic AI untuk memeriksa naskah ilmiah dan paper terbit secara super ketat: angka, data mentah, gambar, sitasi, daftar pustaka, status penarikan, etik, dan kritik metode",
   "author": {"name": "Benny Sukma Negara"}
 }

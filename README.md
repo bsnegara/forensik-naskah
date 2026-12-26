@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25650796.svg)](https://doi.org/10.5281/zenodo.25650796)
 
-Versi 1.1.1, purwarupa: belum diuji pada naskah sungguhan.
+
 
 Memeriksa naskah ilmiah sebelum dikirim: angka yang mustahil, nilai p yang tidak sesuai, pola janggal pada data mentah, dan pernyataan etik yang belum terlihat.
 

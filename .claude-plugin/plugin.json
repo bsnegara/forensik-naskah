@@ -2,6 +2,7 @@
   "name": "forensik-naskah",
   "displayName": "Forensik Naskah",
   "version": "0.1.0",
+  "license": "MIT",
   "description": "Memeriksa konsistensi angka, data mentah, dan kelengkapan pernyataan etik dalam naskah ilmiah",
   "author": {"name": "Benny Sukma Negara"}
 }

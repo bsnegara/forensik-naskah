@@ -13,3 +13,5 @@ Memeriksa naskah ilmiah sebelum dikirim: angka yang mustahil, nilai p yang tidak
     python3 skills/forensik-naskah/scripts/periksa_angka.py skills/forensik-naskah/contoh/angka-contoh.csv --data skills/forensik-naskah/contoh/data-contoh.csv
 
 Semua angka dan data di folder contoh adalah buatan, dan sebagian sengaja salah.
+
+**Lisensi:** [MIT](LICENSE), hak cipta 2026 Benny Sukma Negara. Proyek mandiri, bukan produk resmi Anthropic.

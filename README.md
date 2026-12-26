@@ -1,6 +1,6 @@
 # Forensik Naskah
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25650796.svg)](https://doi.org/10.5281/zenodo.25650796)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25659161.svg)](https://doi.org/10.5281/zenodo.25659161)
 
 
 
@@ -34,6 +34,6 @@ Setiap temuan diperiksa dua kali, diberi tingkat, dan disertai penjelasan yang w
 
 Angka, data, dan naskah di folder contoh adalah buatan. Daftar pustakanya memakai artikel sungguhan, tetapi satu DOI dan satu entri ganda sengaja dibuat salah.
 
-**Sitasi:** Benny Sukma Negara. (2026). *Forensik Naskah* (Versi 1.1.1) [Perangkat lunak]. Zenodo. https://doi.org/10.5281/zenodo.25650796
+**Sitasi:** Benny Sukma Negara. (2026). *Forensik Naskah* (Versi 1.3.0) [Perangkat lunak]. Zenodo. https://doi.org/10.5281/zenodo.25659161
 
 **Lisensi:** [MIT](LICENSE), hak cipta 2026 Benny Sukma Negara. Proyek mandiri, bukan produk resmi Anthropic.

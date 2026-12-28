@@ -1,6 +1,6 @@
 ---
 name: forensik-naskah
-description: Memeriksa integritas naskah atau paper yang sudah terbit secara super ketat, yaitu angka yang mustahil, nilai p yang tidak sesuai, pola janggal pada data mentah, gambar ganda atau berjejak AI, sitasi dan daftar pustaka yang bermasalah, status penarikan, dan pernyataan etik, lalu mengkritisi metode dan klaimnya. Pakai saat pengguna meminta forensik naskah, kritik atau telaah paper, cek data fabrikasi, cek statistik, cek gambar, cek sitasi, cek daftar pustaka, cek etika penelitian, atau telaah sebelum kirim ke jurnal.
+description: Memeriksa integritas naskah atau paper yang sudah terbit secara super ketat, yaitu angka yang mustahil, nilai p yang tidak sesuai, pola janggal pada data mentah, gambar ganda atau berjejak AI, sitasi dan daftar pustaka yang bermasalah, status penarikan, sinyal paper mill, dan pernyataan etik, lalu mengkritisi metode dan klaimnya. Pakai saat pengguna meminta forensik naskah, kritik atau telaah paper, cek data fabrikasi, cek statistik, cek gambar, cek sitasi, cek daftar pustaka, cek etika penelitian, deteksi paper mill, atau telaah sebelum kirim ke jurnal.
 ---
 
 # Forensik Naskah
@@ -11,14 +11,14 @@ Tujuan: menunjukkan hal yang perlu dijelaskan penulis, lengkap dengan letak dan 
 
 Ini mode bawaan. Ketat berarti teliti memeriksa, bukan ringan menuduh.
 
-1. **Periksa semuanya.** Forensik naskah mencakup angka dan data, gambar, sitasi dan daftar pustaka, lalu etik. Untuk paper yang sudah terbit, tambahkan rekam jejak dan kritik. Bila pengguna meminta satu hal, misalnya cek sitasi, kerjakan bagian itu saja.
+1. **Periksa semuanya.** Forensik naskah mencakup angka dan data, gambar, sitasi dan daftar pustaka, lalu etik. Untuk paper yang sudah terbit atau naskah orang lain, tambahkan sinyal paper mill. Untuk paper terbit, tambahkan juga rekam jejak dan kritik. Bila pengguna meminta satu hal, misalnya cek sitasi, kerjakan bagian itu saja.
 2. **Jaga berkas asli.** Jangan mengubahnya. Catat nama berkas dan sidiknya dengan `sha256sum`.
 3. **Buat catatan cakupan.** Hitung seluruh tabel, gambar, hasil uji statistik, dan referensi. Setiap butir berakhir dengan status DIUJI atau TIDAK DIUJI beserta alasannya. Jangan memeriksa contoh saja tanpa mengatakannya.
 4. **Dua putaran.** Putaran pertama mencari temuan. Putaran kedua mencoba menggugurkannya: buka lagi naskah di letak itu, cocokkan salinan angka, baca catatan kaki dan keterangan gambar, lalu cari penjelasan yang sah. Hanya temuan yang bertahan yang dilaporkan, dan sebutkan jumlah yang gugur.
 5. **Beri tingkat.** BERAT: mengubah kesimpulan utama. SEDANG: mengubah angka atau klaim pendukung. RINGAN: tidak mengubah kesimpulan. Tingkat menilai dampak, bukan niat.
 6. **Jawab pertanyaan kerangka.** Baca [kerangka.md](referensi/kerangka.md) dan isi pertanyaannya. Acuannya INSPECT-SR, REAPPRAISED, ISO 21043, ENFSI, dan COPE.
 
-Baca juga [gambar.md](referensi/gambar.md) sebelum memeriksa gambar dan [kritik-paper.md](referensi/kritik-paper.md) bila papernya sudah terbit atau pengguna meminta kritik. Perintah `scripts/...` di ketiga berkas itu berada di `${CLAUDE_SKILL_DIR}`.
+Baca juga [gambar.md](referensi/gambar.md) sebelum memeriksa gambar dan [kritik-paper.md](referensi/kritik-paper.md) bila papernya sudah terbit atau pengguna meminta kritik, serta [papermill.md](referensi/papermill.md) sebelum menilai sinyal paper mill. Perintah `scripts/...` di berkas-berkas itu berada di `${CLAUDE_SKILL_DIR}`.
 
 ## Angka dan data
 
@@ -88,6 +88,7 @@ Jangan mengubah naskah sebelum diminta. Untuk setiap butir tulis ADA (dengan kut
 - Jangan memberi skor kejujuran atau persentase kemungkinan fabrikasi. Tidak ada dasarnya.
 - Naskah yang lolos bukan berarti datanya asli. Data buatan yang rapi bisa lolos semua uji ini.
 - Jangan menyatakan sebuah teks ditulis AI atau sebuah gambar buatan AI tanpa jejak di metadatanya, dan jangan memberi persentase. Alat ini bukan pemeriksa plagiarisme.
+- Jangan menyatakan sebuah paper berasal dari paper mill. Sebutkan sinyal yang ditemukan dan seberapa kuat menurut papermill.md.
 - Paper yang sudah ditarik boleh disebut ditarik, dengan tanggal dan alasan menurut pemberitahuan resminya saja.
 - Penetapan pelanggaran di perguruan tinggi adalah wewenang pimpinan dan senat menurut Permendikbudristek 39/2021. Bila pengguna adalah editor atau pembimbing, sarankan meminta penjelasan dan data mentah dari penulis lebih dulu.
 

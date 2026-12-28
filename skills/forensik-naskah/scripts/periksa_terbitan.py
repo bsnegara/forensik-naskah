@@ -145,6 +145,8 @@ def main():
                 f'ditarik {kapan}, ' + ('SEBELUM paper ini terbit' if kapan < terbit else 'setelah paper ini terbit')
             baris.append([w.get('title'), d, ket])
             print(f'- RUJUKAN DITARIK: {w.get("title")} https://doi.org/{d} ({ket})')
+        if len(ditarik) >= 2:
+            print('- Dua atau lebih rujukan yang ditarik jarang terjadi. Baca referensi/papermill.md dan cek apakah sitasinya relevan.')
         if not ditarik:
             print('- Tidak ada rujukan yang tercatat ditarik.')
         penulis = {x['author']['id'] for x in karya.get('authorships') or [] if x['author'].get('id')}
